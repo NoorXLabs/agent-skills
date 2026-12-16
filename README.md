@@ -8,9 +8,23 @@ Each skill is a directory containing a `SKILL.md` (with `name` + `description` f
 
 | Skill | What it does |
 |-------|--------------|
+| [`catch-up`](skills/catch-up/) | Rechecks an existing task or prioritizes unsettled threads across projects. Ends with a recommended next step and all four invocation reminders. |
 | [`clarify-intent`](skills/clarify-intent/) | Manual-only (`/clarify-intent`). Asks one round of 2–5 clarifying questions with suggested answers, restates the goal and what "done" means, then starts the work. |
 | [`tanstack-cli`](skills/tanstack-cli/) | Uses the TanStack CLI (`@tanstack/cli`) as the source of truth for TanStack docs, libraries, add-ons, scaffolding, and ecosystem info. Replaces the deprecated TanStack MCP server. |
 | [`use-codex`](skills/use-codex/) | Makes Claude the orchestrator and acceptance gate while Codex workers explore GitHub, implement and test locally, repair rejected work, and return explicit session-aware reports. |
+
+## Picking up work with `catch-up`
+
+Use these phrases in a conversation. Each response ends with the recommended action first and all four phrases as reminders.
+
+| Say | What happens |
+|-----|--------------|
+| `catch me up` | Get a read-only briefing on the goal, current state and remaining work. |
+| `catch me up and continue` | Resume authorized work in this thread and verify the result. |
+| `wrap this up` | Finish the agreed work, verify it and clean up resources started for the task. |
+| `catch me up across projects` | Get a read-only list of what needs attention, with links to unsettled T3 Code threads when available. |
+
+Outside T3 Code, the skill uses available conversation history, handoffs and project evidence. Continuing or wrapping up preserves existing permissions for actions such as pushing changes or closing a PR.
 
 ## Installing
 
